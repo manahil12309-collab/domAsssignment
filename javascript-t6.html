@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Javascript-mega test</title>
+</head>
+
+
+<body>
+  <script>
+    document.write("JAVASCRIPT ASSIGMENT");
+
+    // Q:4 code here theory in theory.html file
+
+    document.write(
+      "<br> <br>" + "Q:4" + "<br> <br>",
+    );
+
+    // num
+    let num = 5;
+    document.write(num + "<br>");
+
+    // string
+    let str = "I am String";
+    document.write(str + "<br>");
+
+    // Array
+    let arr = ["I", "am", "array"];
+    document.write(arr + "<br>");
+
+    // function
+    function abc() {
+      document.write("I am function");
+    }
+    abc();
+
+
+
+    // Q:6  code here theory in theory.html file
+
+    document.write(
+      "<br> <br>" + "Q:6" + "<br> <br>",
+    );
+
+    // Arthematic operator
+    let arth = 6;
+    let arth2 = 11;
+    let adding = arth + arth2;
+    document.write("Arthmatec operator using ADD:" + adding + "<br>");
+
+    // Assigment operator
+    let assig = 2;
+    assig *= 3;
+    document.write("assigment operator ussing *= :" + assig + "<br>");
+
+    // comparison operator
+    let comp = 56;
+    comp == 56;
+    document.write("comparison operator using ==: " + comp + "<br>");
+
+
+
+    // Q:8  code here theory in theory.html file
+
+    document.write(
+      "<br> <br>" + "Q:8" + "<br> <br>",
+    );
+
+    let i = 9;
+    if (i >= 8) {
+      document.write("IF STATEMENT: " + "number is greater than 8");
+    } else {
+      document.write("number is less than 8");
+    }
+
+
+
+    //  Loops (5 Questions)
+
+    // Q:3  code here theory in theory.html file
+
+    document.write("<br> <br>" + "Q:3" + "<br> <br>");
+
+
+    let DoW = 1;
+    do {
+      document.write(DoW)
+      DoW++;
+    }
+    while (DoW <= 0);
+
+
+    // Q:4  code here theory in theory.html file
+
+    document.write("<br> <br>" + "Q:4" + "<br> <br>");
+
+    let f = ["Ali", "Ahmed", "Sara"];
+    f.forEach(function (killer) {
+      document.write(killer);
+    });
+
+
+
+    // Functions (7 Questions)
+
+    // Q:6  code here theory in theory.html file
+
+    document.write("<br> <br>" + "Q:6" + "<br> <br>");
+
+    function fun(a, b) {
+      return a * b;
+
+    }
+    document.write(fun(5, 8));
+
+
+
+    // Q:7  code here theory in theory.html file
+
+    document.write("<br> <br>" + "Q:7" + "<br> <br>");
+
+    let kil = (arr) => arr.toUpperCase();
+    document.write(kil("i am in uppercase"));
+
+
+
+    // Q:8  code here theory in theory.html file
+
+    document.write("<br> <br>" + "Q:8" + "<br> <br>");
+
+    setTimeout(function () {
+      document.write("20 second kai baad: Q:8 ");
+    }, 20000);          // 20s kai bad
+
+
+
+    // Q:9  code here theory in theory.html file
+
+    document.write("<br> <br>" + "Q:9 " + "<br> <br>");
+
+
+    // 1.  function with parameter 
+
+    function para(first_name, x) {
+      document.write("My name is:" + first_name + "This is use of:" + x + "<br>")
+    }
+
+    para("Naeem:", "parameter")
+
+
+
+    // 2. function with return
+
+    function retu(a, b, c) {
+      return a * b * c;
+    }
+
+    let result = retu(5, 2, 1);
+    document.write("Result: " + result + ": This is use of Return" + "<br>")
+
+
+
+    // Q:10 code here theory in theory.html file
+
+        document.write("<br> <br>" + "Q:10 " + "<br> <br>");
+
+    function lo() {
+  for (let i = 1; i <= 10; i++) {
+    document.write(i);
+  }
+}
+lo();
+
+
+// Q:11 code here theory in theory.html file
+
+ document.write("<br> <br>" + "Q:11 " + "<br> <br>");
+
+let marks=73;
+if(marks>=80){
+  document.write("congratulation!, You got A1 Grade")
+}
+
+if(marks>=70 && marks<=79){
+  document.write("congratulation!, You got A Grade : using IF ELSE ")
+}
+
+
+        // Nested if else + Switch (5 Questions)
+
+
+// Q:13 code here theory in theory.html file
+
+ document.write("<br> <br>" + "Q:13 " + "<br> <br>");
+
+
+let age=17;
+if(age>=18){
+  document.write("Your age is greater than 18:")
+}
+
+if(age<=17){
+   document.write("Your age is less than 18:")
+}
+
+
+
+
+// Q:14 code here theory in theory.html file
+
+ document.write("<br> <br>" + "Q:14 " + "<br> <br>");
+
+let day = 3;
+
+switch (day) {
+  case 1:
+    document.write("Monday");
+    break;
+
+  case 2:
+    document.write("Tuesday");
+    break;
+
+  case 3:
+    document.write("Wednesday: by using SWITCH statement");
+    break;
+
+  case 4:
+    document.write("Thursday");
+    break;
+
+  case 5:
+    document.write("Friday");
+    break;
+
+  case 6:
+    document.write("Saturday");
+    break;
+
+  case 7:
+    document.write("Sunday");
+    break;
+
+  default:
+    document.write("Invalid day");
+}
+
+
+
+
+// Q:16 code here theory in theory.html file
+
+ document.write("<br> <br>" + "Q:16" + "<br> <br>");
+
+  let numbers = [1, 2, 3, 4, 5, 6];
+
+  for (let i = 0; i < numbers.length; i++) {
+
+    if (numbers[i] % 2 == 0) {
+      document.write(numbers[i] + " is Even<br>");
+    } else {
+      // odd number (nested if-else example)
+    }
+
+  }
+
+
+
+
+    //  General / Mix (3 Questions)
+
+  
+// Q:20 code here theory in theory.html file
+
+
+ document.write("<br> <br>" + "Q:20 " + "<br> <br>");
+
+// 1. && operator
+
+let and=20;
+if(and>=20 && and<=30){
+  document.write(and +":using && OPERATOR")
+}
+
+else{
+  // any statement
+}
+
+
+// 1. || operator
+
+let or=44;
+if(or>=60 || or==44){
+   document.write("<br>"+or +":using || OPERATOR")
+}
+
+
+
+
+   //  Section 1: Variables & Data Types (5 Questions)
+
+
+
+// Q:1 code here theory in theory.html file
+
+ document.write("<br> <br>" + "Q:1 " + "<br> <br>");
+
+
+let glob="I am Global:"
+function boy(){
+   document.write(glob +"<br>")
+// is document.write ko kahin bhi likho ye work kre ga.
+}
+boy();
+
+
+
+// Q:5 code here theory in theory.html file
+
+ document.write("<br> <br>" + "Q:5 " + "<br> <br>");
+
+ let _q5="hello";
+ document.write( "type is "+ typeof _q5 + "<br>");
+ _q5=6;
+ document.write("It has been changed into number: "+_q5);
+
+
+
+    //  Section 2: Operators (5 Questions)
+
+
+// Q:6 code here theory in theory.html file
+
+ document.write("<br> <br>" + "Q:6 " + "<br> <br>");
+
+let nume = 5;
+let stri = "5";
+
+// (==)
+document.write(nume == stri);  
+// true
+document.write("<br>")
+
+// (===)
+document.write(nume === stri); 
+// false
+
+
+
+// Q:7 code here theory in theory.html file
+
+ document.write("<br> <br>" + "Q:7 " + "<br> <br>");
+
+// 1. using &&
+
+let condi=32;
+if(condi>=10 && condi<=50){
+  document.write(" used &&: Number is b/w 10 & 50")
+}
+
+else{
+  document.write("error")
+}
+
+
+let condi_2=41;
+if(condi_2>=10 || condi_2<=50){
+  document.write("<br>"+" used ||: Number is b/w 10 & 50")
+}
+
+else{
+  document.write("error")
+}
+
+
+
+// Q:10 code here theory in theory.html file
+
+ document.write("<br> <br>" + "Q:10 " + "<br> <br>");
+
+let ter=75;
+
+let resut=(ter>=50) ? "passed" : "fail";
+document.write("using ternary operator: "+resut);
+
+
+
+      //  Section 3: If, Nested If, Switch (5 Questions)
+
+      
+// Q:11 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:11" + "<br> <br>");
+
+let mark=65;
+if(mark>=80){
+  document.write("A grade")
+}
+
+if(mark>=60 && mark<=79){
+   document.write(" using if else: B grade")
+}
+
+if(mark>=50 && mark<=59){
+     document.write("C grade")
+}
+
+
+if(mark<50){
+     document.write("fail")
+}
+
+
+
+      
+// Q:13 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:13 " + "<br> <br>");
+
+let marks_2 = 52; 
+
+switch (true) {
+  case (marks_2 >= 80):
+    document.write("grade:A")
+    break;
+
+  case (marks_2 >= 60 && marks_2 <= 79):
+  document.write("grade:B")
+    break;
+
+  case (marks_2 >= 50 && marks_2 <= 59):
+    document.write("using switch: C grade")
+    break;
+
+  default:
+   document.write("fail")
+}
+
+
+
+// Q:15 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:15" + "<br> <br>");
+
+let days="thursday";
+
+switch(days){
+  case "monday":
+  case "tuesday":
+  case "wednesday":
+  case "thursday":
+  case "friday":    
+
+    document.write("using switch : It's Weekday");
+  
+  break;
+
+  default:
+    document.write("weekend");
+
+}
+
+
+            
+          // Section 4: Loops (5 Questions)
+
+
+
+// Q:16 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:16 " + "<br> <br>");
+
+document.write("using for loop prints all even numbers b/w 2 to 20 ")
+for(let loopp=2 ; loopp<=20; loopp++){
+  if(loopp%2==0){
+    document.write("<br>"+loopp)
+  }
+
+  else{
+    // aap ki marzi jo likho
+  }
+}
+
+
+
+
+// Q:17 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:17 " + "<br> <br>");
+
+document.write("using for loop prints all numbers those are divisible with 3 b/w 1 to 30 ")
+let looppp=1;
+while(looppp<=30){
+
+ if(looppp%3==0){
+    document.write("<br>"+looppp)
+  }
+
+  else{
+    // aap ki marzi jo likho
+  }
+ 
+  looppp ++;
+
+}
+
+
+
+// Q:18 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:18" + "<br> <br>");
+
+let doo=5;
+
+do{
+  document.write("condition is false , but it working atleast 1 time : "+doo)
+  doo--;
+}
+
+while(doo>=7)
+
+
+
+
+// Q:19 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:19 " + "<br> <br>");
+
+let arr_2=[1,2,3,4,5]
+let sum=0;
+for(let a=0; a<arr_2.length ; a++){
+sum+=arr_2[a];
+}
+document.write("sum of array[1,2,3,4,5] :"+ sum)
+
+
+
+              // Section 5: Functions (5 Questions)
+
+    
+// Q:21 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:21 " + "<br> <br>");
+
+function max(a,b){
+if(a>b){
+   document.write(a)
+}
+
+else {
+document.write(b)
+}
+}
+
+max(2,3)
+
+
+
+// Q:22 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:22" + "<br> <br>");
+
+let aro=(x,y)=> {
+if(x>y){
+   document.write(x)
+}
+
+else {
+document.write(y)
+}
+}
+
+aro(2,3)
+
+
+
+// Q:23 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:23" + "<br> <br>");
+
+let anony=function(){
+  document.write("10s kai baad: Q:23 ")
+}
+setTimeout(anony,10000)  // 10 s kai baad
+
+
+
+// Q:24 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:24" + "<br> <br>");
+
+function greet(greeting = "I am",name = "default") {
+    document.write(`${greeting}, ${name}!`);
+}
+
+greet()
+
+
+
+// Q:25 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:25" + "<br> <br>");
+
+function squareArray(arr) {
+  return arr.map(num => num * num); // main nai arrow use kiya hai
+}
+
+document.write(squareArray([1, 2, 3, 4])); 
+
+
+
+            //  Section 6: Arrays (10 Questions)
+
+
+
+// Q:27 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:27 " + "<br> <br>");
+
+let array=["Ali", "Ahmed", "Sara"]
+
+array.splice(1,1)
+
+document.write(array)
+
+
+
+// Q:28 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:28" + "<br> <br>");
+
+let _3 = ["cat", "dog", "book", "fry"];
+
+_3.forEach(function hello(word) {
+  if (word.length!=4) {
+    document.write(word + "<br>");
+  }
+});
+
+
+
+// Q:29 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:29" + "<br> <br>");
+
+let m=[45, 60, 30, 90, 55];
+
+let ne=m.filter(m=>m>=50)
+document.write("These number's are greater than 50: "+ ne)
+
+
+
+// Q:30 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:30 " + "<br> <br>");
+
+let ma=[10, 20, 30];
+document.write("pehle: "+ ma)
+
+let New=ma.map(x=> x*10)
+document.write("<br> baad main :"+New)
+
+
+
+// Q:31 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:31 " + "<br> <br>");
+
+// 1. by spread operator:
+document.write("by spread operator: <br>")
+document.write("humnay nhi parha" + "<br> <br>")
+
+
+// 2. by concat:
+document.write("by concat <br>")
+
+let _1=["Babar" , "Rizwan" ,"Fakhar"]
+
+let _2=["Agha" , "Abrar" ,"Saim"]
+
+let last=_1.concat(_2);
+document.write(last)
+
+
+
+// Q:32 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:32 " + "<br> <br>");
+
+let dest = ["1st", "2nd", "3rd", "last"];
+
+let [killer1, , , killer2] = dest;
+
+document.write(killer1 + "<br>");
+document.write(killer2);
+
+
+
+// Q:34 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:34 " + "<br> <br>");
+
+let revers= ["1st","2nd","3rd","4th"]
+revers.reverse();
+document.write(revers.join("-"))
+
+
+
+// Q:35 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:35 " + "<br> <br>");
+
+let people=["Ali", "Ahmed", "Sara", "Hina"]
+people.splice(1,1)
+people.unshift("zoya")
+
+document.write(people)
+
+
+
+          // Section 7: Mix / Logical Challenge (5 Questions)
+
+
+// Q:36 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:36" + "<br> <br>");
+         document.write("prime numbers: 1-50 <br>")
+for(let pri=1 ; pri<=50 ; pri++){
+if(pri%3==0){
+  document.write(pri+"<br>")
+}
+
+}
+
+
+// Q:37 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:37 " + "<br> <br>");
+
+let mar=[30,60,80,45,90]
+let H=mar.map(n=> n>=50 ? "pass" : "fail")
+document.write(H)
+
+
+
+// Q:40 code here theory in theory.html file
+
+document.write("<br> <br>" + "Q:40 " + "<br> <br>");
+
+for(let last=1; last<=20 ; last++){
+  if(last%2==0){
+    document.write(last + "Even" +"<br>")
+  }
+
+  else {
+    document.write(last+ "Odd" + "<br>")
+  }
+}
+
+
+
+
+
+  </script>
+</body>
+
+</html>
